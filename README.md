@@ -1,6 +1,6 @@
 # deepmdc-ecoli-pipeline
 
-This repository provides an automated data retrieval, genome assembly download, Bakta annotation, and feature extraction pipeline for the [DeepMDC](https://github.com/CABGenOrg/deepmdc) project, specifically curated for *Escherichia coli* and Ciprofloxacin antimicrobial resistance (AMR) classification.
+This repository provides an automated data retrieval, genome assembly download, Bakta annotation, and feature extraction pipeline for the [DeepMDC](https://github.com/CABGenOrg/deepmdc) project, specifically curated for *Escherichia coli*.
 
 ---
 
