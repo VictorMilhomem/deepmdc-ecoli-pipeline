@@ -9,7 +9,7 @@
 #let c-non   = ta.palette.at(0)
 
 #align(center + bottom)[
-= Flowchart of ORF and NON-ORF Catalog Creation 
+= ORF and NON-ORF Catalog Flowchart 
 ]
 
 
