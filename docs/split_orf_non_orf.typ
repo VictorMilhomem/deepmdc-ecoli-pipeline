@@ -99,7 +99,7 @@
 
   ta.node(
     "label_norm", (1, 5),
-    [*Record Sample Metadata* \ Stem: `genome_id` (or `sra_ids[0]` \ with `--use-sra-id`) $->$ `<ID>.tsv` \ Normalize label: `R` / `S`],
+    [*Record Sample Metadata* \ `genome_id` (or `sra_ids[0]` \ with `--use-sra-id`) $->$ `<ID>.tsv` \ Normalize label: `R` / `S`],
     fill: c-input.lighten(35%),
     width: 15.5em,
   ),
