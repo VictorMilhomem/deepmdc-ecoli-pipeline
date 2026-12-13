@@ -224,7 +224,7 @@ class OrfDatasetBuilder:
                 )
                 write_tsv(
                     self.non_orfs_dir / table_filename,
-                    ["orf", "templates"],
+                    ["non_orf", "templates"],
                     [[r[3], r[4]] for r in non_orf_rows],
                 )
 
